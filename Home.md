@@ -17,5 +17,6 @@ This wiki will give you an in depth overview of how to get started.
 # Update template name
 
 1. Replace all instances of `MMM-Template` with your MagicMirror² module name, like so: `MMM-Foo-Bar`
-2. Replace all instances of  `[GitHub url]` with your GitHub url, like so: `https://github.com/Dennis-Rosenbaum/MMM-Template`
-3. Replace all instances of  `[Module description]` with the description of your MagicMirror² module
+2. Replace all instances of `[GitHub url]` with your GitHub url, like so: `https://github.com/Dennis-Rosenbaum/MMM-Template`
+3. Replace all instances of `[Module description]` with the description of your MagicMirror² module
+4. Replace all instances of `[Author]` with your name
